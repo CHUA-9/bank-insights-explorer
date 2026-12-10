@@ -34,7 +34,6 @@ No internet connection is needed once the libraries are installed. All data is i
 | Client segments | Profiles of the five K Means segments, comparison with the average client and CSV download of each segment |
 | Complaint topics | The 13 NMF topics with their top terms, trend in 2023, official CFPB issue, outcome and searchable example complaints |
 | Topic finder | Type or paste a new complaint and the app scores it against the same 13 topics and lists similar complaints |
-| Findings | Findings, evidence and recommendations for Task D |
 
 ## Files
 

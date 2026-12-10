@@ -208,8 +208,7 @@ def page_home():
         )
         st.markdown(
             "- **Complaint topics** explores the 13 NMF topics, their terms, trends and outcomes\n"
-            "- **Topic finder** scores any new complaint text against the same topics\n"
-            "- **Findings** lists the main findings with evidence and recommendations"
+            "- **Topic finder** scores any new complaint text against the same topics"
         )
     st.caption(
         "Sources. UCI Machine Learning Repository, Bank Marketing data set (archive.ics.uci.edu/dataset/222/bank+marketing). "
@@ -728,60 +727,6 @@ def page_finder():
                      "excerpt": st.column_config.TextColumn("Start of the complaint", width="large")})
 
 
-FINDINGS_A = [
-    ("Timing and the economy matter more than who is called",
-     "Clients called when the Euribor rate was below 1% subscribed 45.7% of the time, against 4.8% when it was above "
-     "4.5%. PC1, which measures this economic climate, splits clients from 34.3% in its lowest decile to about 5% in "
-     "the top half.",
-     "Plan the size and budget of each campaign around the interest rate cycle. Push hardest when rates are low and, "
-     "when rates are high, call only the warm leads in segments 4 and 5."),
-    ("Calling the same client again and again wastes effort",
-     "The rate falls from 13.0% after one call to 4.1% after eight or more calls. Segment 1 received 5.5 calls per "
-     "client on average and converted only 4.8%.",
-     "Cap the campaign at three calls per client and move the saved time to clients who have never been called."),
-    ("A past success is the strongest single sign of a future sale",
-     "Clients whose previous campaign ended in success subscribed 65.1% of the time, against 8.8% for clients never "
-     "contacted before. Segment 4 (23.6%) and segment 5 (41.4%) hold most of these returning clients.",
-     "Keep a priority list of past subscribers and segments 4 and 5 and call them first in every campaign."),
-    ("Students, retired clients and mobile phones respond best",
-     "Students subscribed 31.4% and retired clients 25.3% of the time, and clients aged 66 and over 46.9%. Mobile "
-     "contact reached 14.7%, against 5.2% for landlines.",
-     "Design offers for younger and older clients, and collect and use mobile numbers wherever possible."),
-]
-FINDINGS_B = [
-    ("Getting money in and out is the biggest source of complaints",
-     "Closed accounts, deposit holds, missing money and transfers together make up 34.1% of complaints. Customer "
-     "service is the largest single topic at 13.6% and grew from 11% of complaints in January to 13% to 16% later "
-     "in the year.",
-     "Explain hold and closure decisions in writing with a clear date when the money will be released, and track "
-     "first contact resolution in the contact centre."),
-    ("Fraud and disputes are rising and rarely end with money back",
-     "Disputed transactions grew from 8.9% of complaints in January to 12% to 15% later in 2023. Only 3.5% of "
-     "identity theft complaints and 18.3% of disputes ended with money back.",
-     "Review how disputes are investigated, give provisional credit while a claim is open and add stronger identity "
-     "checks when accounts are opened."),
-    ("Fees and bonus offers are often settled with money back",
-     "Bonus offer complaints ended with money back 35.0% of the time and ATM complaints 31.7%, against 15.6% "
-     "overall. Overdraft complaints peaked at 18.8% of all complaints in January.",
-     "Write bonus terms in plain language and pay qualifying bonuses automatically. Check fee rules before busy "
-     "periods such as the new year."),
-]
-
-
-def page_findings():
-    st.title("Findings and recommendations")
-    st.write("Each card follows the same pattern. The finding, the evidence from the analysis, then what the bank "
-             "should do about it.")
-    for heading, items in [("Bank marketing campaign (Task A)", FINDINGS_A), ("Customer complaints (Task B)", FINDINGS_B)]:
-        st.subheader(heading)
-        cols = st.columns(2, gap="medium")
-        for i, (finding, evidence, action) in enumerate(items):
-            with cols[i % 2].container(border=True):
-                st.markdown(f"**{finding}**")
-                st.markdown(f":gray[Evidence]  \n{evidence}")
-                st.markdown(f":blue[Recommendation]  \n{action}")
-
-
 pages = {
     "Overview": [st.Page(page_home, title="Home", icon=":material/home:", default=True)],
     "Task A, bank marketing": [
@@ -793,6 +738,5 @@ pages = {
         st.Page(page_topics, title="Complaint topics", icon=":material/topic:", url_path="topics"),
         st.Page(page_finder, title="Topic finder", icon=":material/manage_search:", url_path="finder"),
     ],
-    "Task D": [st.Page(page_findings, title="Findings", icon=":material/lightbulb:", url_path="findings")],
 }
 st.navigation(pages).run()
