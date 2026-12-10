@@ -1,0 +1,6 @@
+cluster,clients,share,subscription_rate,age,calls_this_campaign,calls_before,contacted_before,previous_success,euribor3m,nr_employed,emp_var_rate,cons_conf_idx,cons_price_idx,cellular,retired_or_student,call_duration,cluster_label,top_jobs,busiest_months
+1,9525,0.2313,0.0477,40.2923,5.4709,0.004,0.004,0.0003,4.8732,5216.7262,1.2257,-39.525,93.8913,0.498,0.0381,240.8915,"Repeated Calls, High Rate Period","admin. 25%, blue-collar 23%, technician 18%","jul 29%, may 25%, aug 21%"
+2,17454,0.4239,0.0492,40.1082,1.3884,0.0001,0.0001,0.0,4.8151,5212.2767,1.1048,-39.3233,93.8423,0.4913,0.0351,260.2605,"First Calls, High Rate Period","admin. 24%, blue-collar 24%, technician 18%","may 31%, jul 23%, aug 18%"
+3,6918,0.168,0.1706,37.7415,2.2375,0.0,0.0,0.0,1.3096,5090.8434,-1.8682,-45.9137,93.0208,0.9004,0.0723,264.1441,"New Prospects, Low Rate Period","blue-collar 26%, admin. 25%, technician 14%","may 58%, apr 26%, jun 9%"
+4,4864,0.1181,0.2356,39.9215,1.9616,1.2002,0.9531,0.1976,1.5784,5078.8796,-1.5142,-43.7667,93.3178,0.9161,0.103,267.5179,"Returning Prospects, Low Rate Period","admin. 26%, blue-collar 20%, technician 15%","may 41%, nov 16%, apr 16%"
+5,2415,0.0587,0.4141,45.0986,1.8099,0.5159,0.393,0.1694,0.7923,5039.8789,-3.0213,-30.8111,92.5135,0.8828,0.2555,277.7545,Prime Warm Leads,"admin. 31%, retired 18%, technician 14%","aug 32%, oct 18%, nov 15%"

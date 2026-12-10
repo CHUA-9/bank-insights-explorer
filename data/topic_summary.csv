@@ -1,0 +1,14 @@
+topic,label,complaints (dominant),share of complaints,average share of each complaint,coherence,top terms,monetary relief rate
+1,Identity Theft and Fake Accounts,635,0.042,0.0558,0.1712,"open, open account, account open, name, report, bank account, identity, fraud",0.0346
+2,Disputed and Unauthorised Transactions,1922,0.1272,0.1044,0.2176,"claim, dispute, transaction, deny, file, report, charge, unauthorized",0.1831
+3,Overdraft and Account Fees,1130,0.0748,0.064,0.3223,"fee, overdraft, charge, overdraft fee, charge overdraft, charge fee, fee charge, draft",0.2292
+4,Sign Up Bonus Offers,668,0.0442,0.0488,0.3563,"bonus, deposit, open, offer, promotion, direct deposit, direct, receive bonus",0.3503
+5,Accounts Closed by the Bank,1340,0.0887,0.0805,0.1717,"close, close account, account close, bank close, reason, receive, letter, mail",0.1231
+6,Check Deposits and Fund Holds,1442,0.0955,0.0838,0.2259,"check, deposit, fund, hold, deposit check, check deposit, release, available",0.1117
+7,Customer Service and Contact Problems,2061,0.1364,0.1272,0.1688,"email, phone, number, customer, service, receive, customer service, branch",0.1072
+8,Missing Money and Refunds,1193,0.079,0.098,0.1028,"money, money account, pay, account money, dollar, taken, refund, send",0.1207
+9,Transfers Between Accounts,1172,0.0776,0.0798,0.1973,"transfer, savings, savings account, checking, fund, checking account, wire, access",0.1433
+10,Debit Card Problems,843,0.0558,0.0585,0.2653,"card, debit, debit card, use, purchase, use debit, charge, card use",0.1661
+11,Bill and Credit Card Payments,1134,0.0751,0.0741,0.1831,"credit, payment, credit card, pay, bill, union, credit union, card",0.1578
+12,ATM Cash and Withdrawals,690,0.0457,0.0442,0.2677,"atm, cash, machine, deposit, withdrawal, receipt, atm machine, bank atm",0.3174
+13,Formal Complaints Asking for Resolution,876,0.058,0.081,0.2164,"financial, matter, complaint, provide, consumer, request, issue, action",0.1039

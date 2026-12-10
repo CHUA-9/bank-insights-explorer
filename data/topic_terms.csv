@@ -1,0 +1,196 @@
+topic,label,rank,term,weight
+1,Identity Theft and Fake Accounts,1,open,2.2675
+1,Identity Theft and Fake Accounts,2,open account,1.4513
+1,Identity Theft and Fake Accounts,3,account open,1.3201
+1,Identity Theft and Fake Accounts,4,name,1.2111
+1,Identity Theft and Fake Accounts,5,report,0.7164
+1,Identity Theft and Fake Accounts,6,bank account,0.6938
+1,Identity Theft and Fake Accounts,7,identity,0.6887
+1,Identity Theft and Fake Accounts,8,fraud,0.6481
+1,Identity Theft and Fake Accounts,9,open name,0.6313
+1,Identity Theft and Fake Accounts,10,social,0.5737
+1,Identity Theft and Fake Accounts,11,social security,0.5355
+1,Identity Theft and Fake Accounts,12,security,0.5331
+1,Identity Theft and Fake Accounts,13,account name,0.5329
+1,Identity Theft and Fake Accounts,14,information,0.4973
+1,Identity Theft and Fake Accounts,15,open bank,0.4958
+2,Disputed and Unauthorised Transactions,1,claim,1.1592
+2,Disputed and Unauthorised Transactions,2,dispute,1.1263
+2,Disputed and Unauthorised Transactions,3,transaction,1.0449
+2,Disputed and Unauthorised Transactions,4,deny,0.8552
+2,Disputed and Unauthorised Transactions,5,file,0.6695
+2,Disputed and Unauthorised Transactions,6,report,0.6364
+2,Disputed and Unauthorised Transactions,7,charge,0.6031
+2,Disputed and Unauthorised Transactions,8,unauthorized,0.56
+2,Disputed and Unauthorised Transactions,9,police,0.5057
+2,Disputed and Unauthorised Transactions,10,authorize,0.4709
+2,Disputed and Unauthorised Transactions,11,fraud,0.4624
+2,Disputed and Unauthorised Transactions,12,merchant,0.447
+2,Disputed and Unauthorised Transactions,13,police report,0.4163
+2,Disputed and Unauthorised Transactions,14,fraudulent,0.4161
+2,Disputed and Unauthorised Transactions,15,deny claim,0.3632
+3,Overdraft and Account Fees,1,fee,1.7881
+3,Overdraft and Account Fees,2,overdraft,1.4224
+3,Overdraft and Account Fees,3,charge,1.2154
+3,Overdraft and Account Fees,4,overdraft fee,1.2057
+3,Overdraft and Account Fees,5,charge overdraft,0.5929
+3,Overdraft and Account Fees,6,charge fee,0.3208
+3,Overdraft and Account Fees,7,fee charge,0.2876
+3,Overdraft and Account Fees,8,draft,0.22
+3,Overdraft and Account Fees,9,balance,0.2194
+3,Overdraft and Account Fees,10,account charge,0.2192
+3,Overdraft and Account Fees,11,fee account,0.2175
+3,Overdraft and Account Fees,12,negative,0.2091
+3,Overdraft and Account Fees,13,charge account,0.1994
+3,Overdraft and Account Fees,14,monthly,0.1834
+3,Overdraft and Account Fees,15,bank charge,0.1823
+4,Sign Up Bonus Offers,1,bonus,1.5006
+4,Sign Up Bonus Offers,2,deposit,0.6773
+4,Sign Up Bonus Offers,3,open,0.633
+4,Sign Up Bonus Offers,4,offer,0.6288
+4,Sign Up Bonus Offers,5,promotion,0.622
+4,Sign Up Bonus Offers,6,direct deposit,0.6219
+4,Sign Up Bonus Offers,7,direct,0.59
+4,Sign Up Bonus Offers,8,receive bonus,0.5229
+4,Sign Up Bonus Offers,9,requirement,0.5185
+4,Sign Up Bonus Offers,10,term,0.4463
+4,Sign Up Bonus Offers,11,checking,0.403
+4,Sign Up Bonus Offers,12,checking account,0.3975
+4,Sign Up Bonus Offers,13,within,0.3784
+4,Sign Up Bonus Offers,14,receive,0.3699
+4,Sign Up Bonus Offers,15,qualify,0.368
+5,Accounts Closed by the Bank,1,close,2.0346
+5,Accounts Closed by the Bank,2,close account,1.4945
+5,Accounts Closed by the Bank,3,account close,1.1425
+5,Accounts Closed by the Bank,4,bank close,0.391
+5,Accounts Closed by the Bank,5,reason,0.3872
+5,Accounts Closed by the Bank,6,receive,0.2813
+5,Accounts Closed by the Bank,7,letter,0.2676
+5,Accounts Closed by the Bank,8,mail,0.2302
+5,Accounts Closed by the Bank,9,balance,0.2187
+5,Accounts Closed by the Bank,10,closure,0.2111
+5,Accounts Closed by the Bank,11,account reason,0.1749
+5,Accounts Closed by the Bank,12,check,0.1747
+5,Accounts Closed by the Bank,13,due,0.1728
+5,Accounts Closed by the Bank,14,close bank,0.1581
+5,Accounts Closed by the Bank,15,sent,0.1462
+6,Check Deposits and Fund Holds,1,check,2.3266
+6,Check Deposits and Fund Holds,2,deposit,1.3518
+6,Check Deposits and Fund Holds,3,fund,0.9963
+6,Check Deposits and Fund Holds,4,hold,0.9363
+6,Check Deposits and Fund Holds,5,deposit check,0.8115
+6,Check Deposits and Fund Holds,6,check deposit,0.5738
+6,Check Deposits and Fund Holds,7,release,0.5645
+6,Check Deposits and Fund Holds,8,available,0.5641
+6,Check Deposits and Fund Holds,9,clear,0.5499
+6,Check Deposits and Fund Holds,10,cash,0.4404
+6,Check Deposits and Fund Holds,11,fund available,0.3914
+6,Check Deposits and Fund Holds,12,amount,0.3647
+6,Check Deposits and Fund Holds,13,business,0.3386
+6,Check Deposits and Fund Holds,14,verify,0.3355
+6,Check Deposits and Fund Holds,15,check clear,0.3354
+7,Customer Service and Contact Problems,1,email,0.7839
+7,Customer Service and Contact Problems,2,phone,0.7452
+7,Customer Service and Contact Problems,3,number,0.722
+7,Customer Service and Contact Problems,4,customer,0.6861
+7,Customer Service and Contact Problems,5,service,0.6703
+7,Customer Service and Contact Problems,6,receive,0.6128
+7,Customer Service and Contact Problems,7,customer service,0.6071
+7,Customer Service and Contact Problems,8,branch,0.4584
+7,Customer Service and Contact Problems,9,sent,0.3972
+7,Customer Service and Contact Problems,10,information,0.3812
+7,Customer Service and Contact Problems,11,phone number,0.3791
+7,Customer Service and Contact Problems,12,contact,0.3769
+7,Customer Service and Contact Problems,13,state,0.3758
+7,Customer Service and Contact Problems,14,online,0.3654
+7,Customer Service and Contact Problems,15,representative,0.3538
+8,Missing Money and Refunds,1,money,2.2682
+8,Missing Money and Refunds,2,money account,0.7785
+8,Missing Money and Refunds,3,pay,0.5741
+8,Missing Money and Refunds,4,account money,0.3775
+8,Missing Money and Refunds,5,dollar,0.3662
+8,Missing Money and Refunds,6,taken,0.3489
+8,Missing Money and Refunds,7,refund,0.3398
+8,Missing Money and Refunds,8,send,0.3387
+8,Missing Money and Refunds,9,sent,0.3232
+8,Missing Money and Refunds,10,bill,0.2988
+8,Missing Money and Refunds,11,use,0.2988
+8,Missing Money and Refunds,12,people,0.2962
+8,Missing Money and Refunds,13,return,0.2919
+8,Missing Money and Refunds,14,company,0.2892
+8,Missing Money and Refunds,15,money bank,0.2744
+9,Transfers Between Accounts,1,transfer,1.254
+9,Transfers Between Accounts,2,savings,1.2424
+9,Transfers Between Accounts,3,savings account,1.0471
+9,Transfers Between Accounts,4,checking,0.914
+9,Transfers Between Accounts,5,fund,0.7339
+9,Transfers Between Accounts,6,checking account,0.7196
+9,Transfers Between Accounts,7,wire,0.4479
+9,Transfers Between Accounts,8,access,0.4162
+9,Transfers Between Accounts,9,checking savings,0.3581
+9,Transfers Between Accounts,10,wire transfer,0.3286
+9,Transfers Between Accounts,11,transfer fund,0.3131
+9,Transfers Between Accounts,12,account transfer,0.3079
+9,Transfers Between Accounts,13,transfer money,0.2566
+9,Transfers Between Accounts,14,transfer account,0.2448
+9,Transfers Between Accounts,15,online,0.2337
+10,Debit Card Problems,1,card,2.0351
+10,Debit Card Problems,2,debit,1.6827
+10,Debit Card Problems,3,debit card,1.6178
+10,Debit Card Problems,4,use,0.7427
+10,Debit Card Problems,5,purchase,0.4347
+10,Debit Card Problems,6,use debit,0.3706
+10,Debit Card Problems,7,charge,0.3603
+10,Debit Card Problems,8,card use,0.324
+10,Debit Card Problems,9,pin,0.2726
+10,Debit Card Problems,10,cancel,0.2491
+10,Debit Card Problems,11,use card,0.2485
+10,Debit Card Problems,12,decline,0.211
+10,Debit Card Problems,13,stolen,0.1899
+10,Debit Card Problems,14,transaction,0.1819
+10,Debit Card Problems,15,account debit,0.1749
+11,Bill and Credit Card Payments,1,credit,1.5685
+11,Bill and Credit Card Payments,2,payment,1.1015
+11,Bill and Credit Card Payments,3,credit card,0.8125
+11,Bill and Credit Card Payments,4,pay,0.4668
+11,Bill and Credit Card Payments,5,bill,0.4232
+11,Bill and Credit Card Payments,6,union,0.4067
+11,Bill and Credit Card Payments,7,credit union,0.4003
+11,Bill and Credit Card Payments,8,card,0.3964
+11,Bill and Credit Card Payments,9,paid,0.3422
+11,Bill and Credit Card Payments,10,federal,0.2955
+11,Bill and Credit Card Payments,11,late,0.258
+11,Bill and Credit Card Payments,12,checking,0.2391
+11,Bill and Credit Card Payments,13,credit account,0.2357
+11,Bill and Credit Card Payments,14,federal credit,0.23
+11,Bill and Credit Card Payments,15,checking account,0.2298
+12,ATM Cash and Withdrawals,1,atm,1.8733
+12,ATM Cash and Withdrawals,2,cash,0.7553
+12,ATM Cash and Withdrawals,3,machine,0.6482
+12,ATM Cash and Withdrawals,4,deposit,0.4833
+12,ATM Cash and Withdrawals,5,withdrawal,0.4211
+12,ATM Cash and Withdrawals,6,receipt,0.3797
+12,ATM Cash and Withdrawals,7,atm machine,0.3215
+12,ATM Cash and Withdrawals,8,bank atm,0.2707
+12,ATM Cash and Withdrawals,9,withdraw,0.2694
+12,ATM Cash and Withdrawals,10,deposit cash,0.2555
+12,ATM Cash and Withdrawals,11,branch,0.2511
+12,ATM Cash and Withdrawals,12,cash deposit,0.2476
+12,ATM Cash and Withdrawals,13,deposit atm,0.2433
+12,ATM Cash and Withdrawals,14,error,0.2422
+12,ATM Cash and Withdrawals,15,claim,0.2414
+13,Formal Complaints Asking for Resolution,1,financial,0.7146
+13,Formal Complaints Asking for Resolution,2,matter,0.6813
+13,Formal Complaints Asking for Resolution,3,complaint,0.6592
+13,Formal Complaints Asking for Resolution,4,provide,0.5876
+13,Formal Complaints Asking for Resolution,5,consumer,0.5379
+13,Formal Complaints Asking for Resolution,6,request,0.5342
+13,Formal Complaints Asking for Resolution,7,issue,0.4879
+13,Formal Complaints Asking for Resolution,8,action,0.4497
+13,Formal Complaints Asking for Resolution,9,regard,0.4331
+13,Formal Complaints Asking for Resolution,10,resolve,0.4167
+13,Formal Complaints Asking for Resolution,11,resolution,0.3846
+13,Formal Complaints Asking for Resolution,12,write,0.3744
+13,Formal Complaints Asking for Resolution,13,concern,0.3673
+13,Formal Complaints Asking for Resolution,14,situation,0.3568
+13,Formal Complaints Asking for Resolution,15,cfpb,0.3538
